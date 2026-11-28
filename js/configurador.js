@@ -16,7 +16,7 @@
              {id:"form",t:"Formulario o WhatsApp",e:"Formulario o botón de WhatsApp con el mensaje ya armado"},
              {id:"pub",t:"Publicación y dominio",e:"Publicación online con actualización automática"},
              {id:"panel",t:"Panel de pedidos",e:"Panel con ingreso para ver y gestionar los pedidos"}],
-     nota:"Referencias propias: este sitio, el del consultorio y el de Hiro Digital."},
+     nota:"Referencias propias: este sitio, el consultorio y Hiro Digital."},
     {id:"sistema",nombre:"Sistema de gestión a medida",
      focoTit:"2 · Para qué rubro",
      focos:[{id:"comercio",t:"Comercio",e:"Pensado para un local con atención al público"},
